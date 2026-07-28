@@ -1,0 +1,24 @@
+GET https://earth-search.aws.element84.com/v1
+
+###
+
+GET https://earth-search.aws.element84.com/v1/collections/cop-dem-glo-90
+
+###
+
+GET http://localhost:8080 HTTP/1.1
+
+###
+GET http://localhost:8080/collections
+
+###
+
+GET http://localhost:8080/collections/pointclouds/items
+
+###
+
+GET http://localhost:8081/Files_Voxel_CNN_LR/Linker_Rhein/QGIS/COPC/Prio_1/segment_84.copc.laz
+
+### Check COPC range-request support
+GET http://localhost:8081/Files_Voxel_CNN_LR/Linker_Rhein/QGIS/COPC/Prio_1/segment_84.copc.laz
+Range: bytes=0-99
